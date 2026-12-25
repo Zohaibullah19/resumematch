@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ResumeMatch — does your resume match the job?</title>
+<link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<header>
+  <div class="logo">✓</div>
+  <div><h1>ResumeMatch</h1><p>Paste your resume + the job post. See exactly which keywords you match — and which you're missing.</p></div>
+</header>
+<main>
+  <section class="card">
+    <div class="grid">
+      <div>
+        <label for="resume">Your resume</label>
+        <textarea id="resume" rows="14" placeholder="Paste your resume text here…"></textarea>
+        <div class="row"><label class="filebtn">Upload .txt / .pdf<input type="file" id="resume_file" accept=".txt,.md,.pdf" hidden></label><span id="fname" class="muted"></span></div>
+      </div>
+      <div>
+        <label for="job">Job description</label>
+        <textarea id="job" rows="14" placeholder="Paste the job description here…"></textarea>
+        <div class="row"><button id="sample" class="ghost" type="button">Load sample</button></div>
+      </div>
+    </div>
+    <button id="go" type="button">Analyse match →</button>
+    <p id="error" class="error"></p>
+    <p class="muted small">Private by design: text is analysed in memory only and never stored. Honest note: this is a transparent keyword heuristic, not a real ATS — no tool can guarantee an interview.</p>
+  </section>
+  <section id="results" class="card hidden">
+    <div class="scorewrap">
+      <div class="ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="track"/><circle cx="60" cy="60" r="52" class="bar" id="ringbar"/></svg>
+      <div class="ringnum"><span id="score">0%</span><small>match</small></div></div>
+      <div>
+        <h2 id="grade"></h2>
+        <p id="summary" class="muted"></p>
+        <p id="weighted" class="muted"></p>
+        <button id="report" class="ghost" type="button">Download report (.md)</button>
+      </div>
+    </div>
+    <h3>✅ Matched skills</h3><div id="matched" class="chips"></div>
+    <h3>⚠️ Missing keywords <span class="muted small">(add only if genuinely true)</span></h3><div id="missing" class="chips"></div>
+    <h3>Resume structure checks <span id="checkcount" class="muted small"></span></h3><ul id="checks" class="checks"></ul>
+    <h3>💡 Suggestions</h3><ul id="suggestions"></ul>
+  </section>
+</main>
+<footer>Built by Zohaib Ullah — Full-Stack Developer · Python + Flask · MIT licensed</footer>
+<script src="/static/app.js"></script>
+</body></html>
