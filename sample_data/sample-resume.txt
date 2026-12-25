@@ -1,0 +1,29 @@
+Alex Developer
+alex@example.com | github.com/alexdev | linkedin.com/in/alexdev
+
+Summary
+Full-stack developer who builds web apps with React, Node.js and Django.
+
+Skills
+Python, JavaScript, React, Node.js, Express, Django, Flutter, Firebase,
+MongoDB, MySQL, HTML, CSS, Git, GitHub, REST API, Responsive Design
+
+Experience
+Web Developer Intern — CodeAlpha (2026)
+- Built a Django e-commerce store with authentication and payments
+- Developed REST API endpoints used by 200 users
+- Automated invoice generation, reduced manual work by 60%
+
+Projects
+InvoiceFlow — bulk PDF invoice generator (Python, Flask) that turns a CSV
+of orders into branded PDF invoices in seconds, with automated tests.
+ShopHub — Django e-commerce platform with MySQL, cart, checkout and an
+admin dashboard for managing products, orders and customers.
+FileTidy — smart file organiser that sorts messy folders by type and month
+and flags exact duplicate files by content hash before download.
+
+Education
+BS Software Engineering, City University (2024-2029)
+
+Certifications
+Udemy Django certificate

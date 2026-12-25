@@ -1,0 +1,6 @@
+Full-Stack Developer (Remote)
+We need a developer with React, Node.js, Express and MongoDB experience.
+You will build REST API services, write unit testing with Jest, and deploy
+with Docker on AWS. Experience with TypeScript, CI/CD and GraphQL is a plus.
+Strong communication, problem solving and teamwork matter. Python or Django
+experience is welcome. Responsive design and Git are required every day.
